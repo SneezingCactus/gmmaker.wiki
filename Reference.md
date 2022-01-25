@@ -1,0 +1,1 @@
+Contains information about each block in gmmaker.

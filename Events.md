@@ -1,1 +1,0 @@
-Contains information about each event block in gmmaker.

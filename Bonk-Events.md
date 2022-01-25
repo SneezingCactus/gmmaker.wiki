@@ -30,7 +30,7 @@ Runs its code when a player dies. Changing the player's position will not preven
 <img src="https://cdn.discordapp.com/attachments/935382514720178276/935564663834435584/onplayerdie.png" height="80"/>
 
 ## when player collides
-Runs its code when a player collides with a specified type of object (a player, an arrow or a platform). This player will be the target player. If you choose to store info on variables, it will store useful information depending on the type of object:
+Runs its code when a player collides with a specified type of object (a player, an arrow or a platform). This player will be the target player. If you choose to store info on variables, it will store useful information on variables depending on the type of object:
 
 Collision with another player:
 * hit player id: The id of the player that got hit.
@@ -41,12 +41,14 @@ Collision with an arrow:
 
 Collision with a platform:
 * hit platform id: The id of the platform that got hit.
-* hit normal x, hit normal y: Vector of magnitude 1 which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
+* hit normal x, hit normal y: Vector of magnitude 1 (distance from x:0 y:0 to this vector will always be 1) which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
+
+These variables can be found on the Variables category.
 
 <img src="https://cdn.discordapp.com/attachments/935382514720178276/935547517561630761/whenplayercollides.png" height="110"/>
 
 ## when player's arrow collides
-Runs its code when an arrow collides with a specified type of object (a player, an arrow or a platform). The arrow's owner will be the target player. If you choose to store info on variables, it will store useful information depending on the type of object:
+Runs its code when an arrow collides with a specified type of object (a player, an arrow or a platform). The arrow's owner will be the target player. If you choose to store info on variables, it will store useful information on variables depending on the type of object:
 
 Collision with any:
 * own arrow number: The arrow number of the arrow owned by the target player.
@@ -60,12 +62,14 @@ Collision with another arrow:
 
 Collision with a platform:
 * hit platform id: The id of the platform that got hit.
-* hit normal x, hit normal y: Vector of magnitude 1 which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
+* hit normal x, hit normal y: Vector of magnitude 1 (distance from x:0 y:0 to this vector will always be 1) which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
+
+These variables can be found on the Variables category.
 
 <img src="https://media.discordapp.net/attachments/935382514720178276/935564316256632943/whenarrowcollides.png" height="110"/>
 
 ## when any platform collides
-Runs its code when a platform collides with a specified type of object (a player, an arrow or a platform). This will execute for every alive player. If you choose to store info on variables, it will store useful information depending on the type of object:
+Runs its code when a platform collides with a specified type of object (a player, an arrow or a platform). This will execute for every alive player. If you choose to store info on variables, it will store useful information on variables depending on the type of object:
 
 Platform-platform collision events will happen twice, but with swapped ids (platform id will be hit platform id, and viceversa).
 
@@ -81,6 +85,8 @@ Collision with an arrow:
 
 Collision with a platform:
 * hit platform id: The id of the other platform that got hit.
-* hit normal x, hit normal y: Vector of magnitude 1 which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
+* hit normal x, hit normal y: Vector of magnitude 1 (distance from x:0 y:0 to this vector will always be 1) which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
+
+These variables can be found on the Variables category.
 
 <img src="https://cdn.discordapp.com/attachments/935382514720178276/935564557622059069/whenplatformcollides.png" height="110"/>

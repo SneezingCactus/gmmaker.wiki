@@ -1,6 +1,6 @@
-Events are blocks that can store code. This code is run each time a certain condition is met. All blocks must be inside these, or else the mode will not save, and no code will run.
+Events are blocks that can store code. This code is run each time a certain condition is met. All blocks must be inside these, or else the mode will not save, and no code will run. There can only be ONE instance of each event block. However, you can have multiple collision event instances of the same object type if these target different types of objects (for example, you can have a "on player collide with player" and a "on player collide with arrow", but not multiple "on player collide with player").
 
-Every time one of these events run their code, a player target is set. Blocks like "change player property" and "get player's colour" will target this player, unless specified otherwise (for example, when changing the property of a player with a certain id).
+Every time one of these events run their code, a player target is set. Blocks like "change player property" and "get player's colour" will target this player, unless specified otherwise (for example, when changing a property of a player with a certain id).
 
 Some event blocks (on round start, on physics step, on render, on platform collides) happen once for each alive player, while others (on player die, when player collides, when arrow collides) happen only for the player/s that triggered that event (for example, a player that collided will other player will trigger the "when player collides" block for both that player and the player it collided with).
 

@@ -9,9 +9,9 @@ If you give a block an identifier to a non existent object, it will output Infin
 ## Referring to an arrow
 To refer to an arrow, we need the identifier of the player that shot the arrow, and a number. That number indicates in which order that arrow was shot. Arrow number 1 is the first arrow shot, arrow number 2 is the second, and so on. 
 
-Unlike identifiers, the number that refers to an arrow can change if one of the previous arrows gets deleted, because the order of the arrows will shift.
+Unlike identifiers, the number that refers to an arrow can change if one of the previous arrows gets deleted, because the order of the arrows shifts.
 
 ## Referring to a shape
 To refer to an shape, we need the identifier of the platform that contains it, and a number that indicates where that shape is in view order. The number goes from 1 (being the farthest shape) to the total amount of shapes in the platform (being the nearest shape). 
 
-Similar to arrows, if a shape gets deleted, the order of the shapes will shift, and so, the numbers that come after the deleted shape's number will refer to different shapes.
+Similar to arrows, if a shape gets deleted, the order of the shapes shifts, and so, the numbers that come after the deleted shape's number will refer to different shapes.

@@ -2,7 +2,7 @@ Events are blocks that can store code. This code is run each time a certain cond
 
 Every time one of these events run their code, a player target is set. Blocks like "change player property" and "get player's colour" will target this player, unless specified otherwise (for example, when changing a property of a player with a certain id).
 
-Some event blocks (on round start, on physics step, on render, on platform collides) happen once for each alive player, while others (on player die, when player collides, when arrow collides) happen only for the player/s that triggered that event (for example, a player that collided with another player will trigger the "when player collides" block for both that player and the player it collided with).
+Some event blocks (on round start, on physics step, on render, on platform collides) happen once for each player that has been alive at least once in the round (which means people in Spectating and people that joined mid-game don't count), while others (on player die, when player collides, when arrow collides) happen only for the player/s that triggered that event (for example, a player that collided with another player will trigger the "when player collides" block for both that player and the player it collided with).
 
 
 ## on round start
@@ -18,7 +18,7 @@ Runs its code 30 times a second. This rate is consistent between all players.
 <img src="https://media.discordapp.net/attachments/935382514720178276/935542383532191794/physicsstep.png" height="80"/>
 
 ## on render
-Runs its code each time a frame is drawn in the screen. This rate depends on the FPS of the player, therefore it's not consistent. Because of this, game-modifying blocks (such as set player property and create arrow) are disabled in this event, to prevent desynchronization between players.
+Runs its code each time a frame is drawn in the screen. This rate depends on the FPS of the player, therefore it's not consistent. Because of this, game-modifying blocks (such as set player property and create arrow) as well as camera movement is disabled in this event, to prevent desynchronization between players.
 
 
 <img src="https://cdn.discordapp.com/attachments/935382514720178276/935545550365917244/onrender.png" height="80"/>

@@ -37,10 +37,11 @@ Collision with another player:
 
 Collision with an arrow:
 * hit player id: The id of the arrow's owner.
-* hit arrow number: The arrow number of the arrow that got hit.
+* hit arrow number: The number of the arrow that got hit.
 
 Collision with a platform:
 * hit platform id: The id of the platform that got hit.
+* hit shape number: The number of the shape that got hit.
 * hit normal x, hit normal y: Vector of magnitude 1 (distance from x:0 y:0 to this vector will always be 1) which corresponds to the direction of the face the player touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
 
 These variables can be found on the Variables category.
@@ -58,10 +59,11 @@ Collision with a player:
 
 Collision with another arrow:
 * hit player id: The id of the arrow's owner.
-* hit arrow number: The arrow number of the arrow that got hit.
+* hit arrow number: The number of the arrow that got hit.
 
 Collision with a platform:
 * hit platform id: The id of the platform that got hit.
+* hit shape number: The number of the shape that got hit.
 * hit normal x, hit normal y: Vector of magnitude 1 (distance from x:0 y:0 to this vector will always be 1) which corresponds to the direction of the face the arrow touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
 
 These variables can be found on the Variables category.
@@ -74,17 +76,19 @@ Runs its code when a platform collides with a specified type of object (a player
 Platform-platform collision events will happen twice, but with swapped ids (platform id will be hit platform id, and viceversa).
 
 Collision with any:
-* platform id: The platform id of one of the platforms that got hit.
+* own platform id: The platform id of one of the platforms that got hit.
+* own shape number: The number of the shape of one of the platform that got hit.
 
 Collision with another player:
 * hit player id: The id of the player that got hit.
 
 Collision with an arrow:
 * hit player id: The id of the arrow's owner.
-* hit arrow number: The arrow number of the arrow that got hit.
+* hit arrow number: The number of the arrow that got hit.
 
 Collision with a platform:
 * hit platform id: The id of the other platform that got hit.
+* hit shape number: The number of the shape of the other platform that got hit.
 * hit normal x, hit normal y: Vector of magnitude 1 (distance from x:0 y:0 to this vector will always be 1) which corresponds to the direction of the face the platform touched. Read more about normals [here](https://en.wikipedia.org/wiki/Normal_(geometry)).
 
 These variables can be found on the Variables category.

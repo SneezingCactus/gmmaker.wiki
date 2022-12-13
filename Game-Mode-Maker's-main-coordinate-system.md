@@ -6,10 +6,4 @@ Another difference is that it doesn't remain constant to map size, like the map 
 
 However, if you want something to have a constant size on all maps, you can divide its x and y values by `game.state.physics.ppm`.
 
-***
-
-The only places where this coordinate system isn't used is in map data and in image regions.
-
-Map data (`game.lobby.settings.map`) uses the map editor units you may be used to: point zero is the center of the screen, and it remains constant to map size.
-
-Image regions are meant to define a rectangle region in an image to display, so pixels are used instead.
+The only places where this coordinate system isn't used is in image regions. Image regions are meant to define a rectangle region in an image to display, so pixel amounts are used instead.

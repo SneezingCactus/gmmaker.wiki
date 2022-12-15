@@ -22,7 +22,7 @@ game.events.addEventListener('step', {perPlayer: true}, function(id) {
   // executes on each step, and for every player
 
   // discs go spinny
-  if (game.state.discs[id]) game.state.discs[id].a += game.state.discs[id].v[0];
+  if (game.state.discs[id]) game.state.discs[id].a += game.state.discs[id].lv[0];
 });
 ```
 

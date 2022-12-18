@@ -1,6 +1,6 @@
 ## Userscript version (recommended)
 
-Make sure you have the [Code Injector](https://greasyfork.org/en/scripts/433861-code-injector-bonk-io) userscript installed, then download the `gmmaker-USERSCRIPT.zip` file from [Releases](https://github.com/SneezingCactus/gmmaker/releases) and, depending on the userscript extension you're using:
+Make sure you have the [Code Injector](https://greasyfork.org/en/scripts/433861-code-injector-bonk-io) userscript installed, then download the `gmmaker-(version)-USERSCRIPT.zip` file from [Releases](https://github.com/SneezingCactus/gmmaker/releases) and, depending on the userscript extension you're using:
 
 <details>
 <summary>In Tampermonkey</summary>
@@ -25,7 +25,7 @@ Make sure you have the [Code Injector](https://greasyfork.org/en/scripts/433861-
 
 **The extension version of gmmaker on Chrome will stop working on June 2023. It is recommended you use the userscript version instead.**
 
-Download the `gmmaker-EXTENSION.zip` file from [Releases](https://github.com/SneezingCactus/gmmaker/releases) and then, depending on your browser:
+Download the `gmmaker-(version)-EXTENSION.zip` file from [Releases](https://github.com/SneezingCactus/gmmaker/releases) and then, depending on your browser:
 
 <details>
 <summary>In Chrome (and other Chromium-based browsers, hopefully)</summary>
